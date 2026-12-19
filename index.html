@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MANORA | Modern Fashion</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <script type="module" src="js/main.js"></script>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">MANORA</div>
+
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">New Arrivals</a>
+      </nav>
+      <div class="nav-icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <i class="fa-regular fa-user"></i>
+
+        <i class="fa-regular fa-heart"></i>
+
+        <button class="cart-toggle" id="cart-toggle">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-subtitle">THE NEW SEASON COLLECTION</p>
+
+        <h1 class="hero-big-title">Style That Speaks<br />Without Words.</h1>
+
+        <p class="hero-description">
+          Discover timeless fashion. Designed for every moment.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#" class="hero-btn" id="men">MEN</a>
+          <a href="#" class="hero-btn">WOMEN</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop By Category -->
+
+    <section class="categories">
+      <div class="section-heading">
+        <p>EXPLORE OUR COLLECTIONS</p>
+        <h1>SHOP BY CATEGORY</h1>
+      </div>
+
+      <div class="category-container">
+        <!-- Men's Category -->
+
+        <div class="category-card men-card">
+          <div class="category-content">
+            <h3>Men's Collection</h3>
+            <a href="#">EXPLORE MENU</a>
+          </div>
+        </div>
+
+        <!-- Women's Category -->
+
+        <div class="category-card women-card">
+          <div class="category-content">
+            <h3>Women's Collection</h3>
+            <a href="#">EXPLORE MENU</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Featured Products -->
+
+    <section class="featured-products">
+      <div class="section-heading">
+        <p>HANDPICKED FOR YOU</p>
+        <h2>Featured Products</h2>
+      </div>
+
+      <div class="product-container" id="product-container">
+        <!-- Products will be added using JavaScript -->
+      </div>
+    </section>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-header">
+        <h2>Your Shopping Bag</h2>
+
+        <button id="close-cart">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="cart-container">
+        <!-- Cart products will appear here -->
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about">
+      <div class="lines">
+        <div class="heading">
+          <div>WHO WE ARE</div>
+          <div class="line"></div>
+        </div>
+        <div class="bold-heading"><h1>Fashion That Defines You.</h1></div>
+        <div class="third-heading">
+          <pre>
+At MANORA, we believe fashion is more than just clothing.
+It's a way to express your personality, confidence and individuality.
+Discover thoughtfully selected styles that bring elegance
+and comfort to your everyday life.
+          </pre>
+        </div>
+      </div>
+      <div class="about-image">
+        <img
+          src="../shopping  website/assets/images/pretty-beautiful-sexy-elegance-women-skin-tan-body-fashion-model-glamor-pose-wear-trend-dress-casual-clothes-party-summer-147663661.webp"
+          alt=""
+        />
+      </div>
+    </section>
+
+    <!-- fixed background section -->
+     <section class="fixed-banner">
+      <div class="banner-content">
+        <p>DISCOVER THE MONORA EXPERIENCE </p>
+        <h1>Elegance in Every Moment. </h1>
+        <a href="#">EXPLORE COLLECTIONS </a>
+      </div>
+     </section>
+
+    <!-- newsletter section -->
+    <section class="subscribe">
+      <div class="sub-headers">
+        <div class="top-heading">
+          <div class="side-line"></div>
+          <p>A LITTLE SOMETHING EXTRA</p>
+          <div class="side-line"></div>
+        </div>
+        <h1>Stay in Style</h1>
+        <p>
+          Be the first to discover our latest collections,exclusive offers and
+          fashion inspiration
+        </p>
+      </div>
+      <div class="input">
+        <div>
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            class="email-here"
+          />
+        </div>
+        <button class="sub-btn">Submit</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+      <div class="upper">
+        <div class="one">
+          <h1>MANORA</h1>
+          <h4>Style That Speaks Without Words.</h4>
+          <div class="one-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+          </div>
+        </div>
+        <div class="ver-lines"></div>
+        <div class="two">
+          <h3>QUICK LINKS</h3>
+          <p>Home</p>
+          <p>Men</p>
+          <p>Women</p>
+          <p>New Arrivals</p>
+        </div>
+        <div class="ver-lines"></div>
+        <div class="three">
+          <h3>CUSTOMER SERVICE</h3>
+          <p>Contact Us</p>
+          <p>Shipping Policy</p>
+          <p>Return Policy</p>
+          <p>FAQs</p>
+        </div>
+        <div class="ver-lines"></div>
+        <div class="four">
+          <h3>CONTACT</h3>
+          <div class="mail">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="">support@manora.com</a>
+          </div>
+          <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+      <div class="underline"></div>
+      <div class="manora-rights">
+        <div><i class="fa-solid fa-copyright"></i></div>
+        <h4>2026 MANORA. All Rigths Reserved</h4>
+      </div>
+    </section>
+  </body>
+</html>

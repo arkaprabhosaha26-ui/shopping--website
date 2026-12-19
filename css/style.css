@@ -1,0 +1,491 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f6f1;
+  color: #111111;
+  font-family: Arial, sans-serif;
+}
+/* Navbar */
+
+.navbar {
+  background-color: #f8f6f1;
+  padding: 25px 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e0d8;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-size: 16px;
+}
+.nav-links a:hover {
+  color: #a68a64;
+
+  transition: 0.3s;
+}
+
+/* Icons */
+
+.nav-icons {
+  display: flex;
+  gap: 20px;
+}
+.nav-icons i {
+  font-size: 17px;
+  cursor: pointer;
+}
+.nav-icons i:hover {
+  color: #a68a64;
+  transition: 0.3s ease;
+}
+
+/* Hero Section */
+.hero {
+  height: 600px;
+  width: 100%;
+  background-color: #f8f6f1;
+  background-image: url("../assets/images/f01f4ba1-4f56-4169-9797-9b022d321cfa.png");
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  color: black;
+  padding: 0 8%;
+}
+/* hero conten */
+.hero-content {
+  max-width: 750px;
+}
+.hero-subtitle {
+  font-size: 18px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+.hero-big-title {
+  font-size: 58px;
+  font-weight: bold;
+  line-height: 1.2;
+
+  margin-bottom: 20px;
+}
+.hero-description {
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+.hero-buttons {
+  display: flex;
+  padding-left: 85px;
+  gap: 20px;
+}
+.hero-btn {
+  border: 1px solid #79603e;
+  font-size: 15px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 10px;
+}
+#men {
+  padding: 10px 25px;
+}
+/* Shop By Category */
+
+.categories {
+  padding: 80px 8%;
+  background-color: #f8f6f1;
+}
+
+/* Section Heading */
+
+.categories {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+.section-heading {
+  align-items: center;
+  text-align: center;
+  line-height: 50px;
+}
+.section-heading p {
+  font-size: 30px;
+  color: #362a1a;
+}
+.section-heading h1 {
+  font-size: 50px;
+}
+.category-container {
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.category-card {
+  height: 500px;
+  width: 450px;
+  border-radius: 20px;
+  box-shadow: 10px 10px 20px black;
+}
+.men-card {
+  background-image: url(../assets/images/men/Indian_male_model_fashion_editorial_202607251913_5.webp);
+  background-size: cover;
+}
+.women-card {
+  background-image: url(../assets/images/women/1c1c1490534e02a8ceed4bd07e3c23bc.jpg);
+  background-size: cover;
+}
+.category-content {
+  padding-top: 420px;
+  text-align: center;
+}
+.category-content h3 {
+  font-size: 40px;
+  color: rgb(0, 0, 0);
+  font-weight: bolder;
+  text-shadow: 10px 10px 20px rgb(239, 235, 235);
+}
+.category-content a {
+  text-decoration: none;
+  font-size: 15px;
+  color: white;
+  font-weight: bold;
+  height: 20px;
+  width: 100%;
+  background-color: black;
+  padding: 5px;
+  border-radius: 5px;
+}
+.product-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 25px;
+}
+.product-card {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+.product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.product-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.product-card button {
+  padding: 10px;
+  margin-top: 5px;
+  color: rgb(255, 255, 255);
+  background-color: #79603e;
+  border-radius: 7px;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 10px;
+  
+}
+.product-card button:hover{
+    box-shadow: 10px 10px 20px rgb(75, 73, 73);
+    cursor: pointer;
+}
+
+
+/* CART DRAWER */
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 460px;
+    height: 100vh;
+    background-color: white;
+    transform:translateX(100%);
+    transition: transform 0.4s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+.cart-drawer.active {
+    transform: translateX(0);
+}
+/* CART OVERLAY */
+
+.cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 999;
+}
+.cart-overlay.active{
+  opacity: 1;
+  visibility:visible;
+}
+
+/* CART HEADER */
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+#close-cart {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+#cart-container {
+    padding: 20px;
+}
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+.cart-item img {
+    width: 80px;
+    height: 90px;
+    object-fit: cover;
+}
+.cart-item h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+.cart-item p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.cart-item button {
+    padding: 5px 10px;
+    margin: 0 3px;
+    cursor: pointer;
+}
+#cart-container h3 {
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: right;
+}
+.about{
+  height: 400px;
+  width: 100vw;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #b69c77;
+}
+.about-image {
+    width: 50%;
+    height: 350px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.heading{
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+.line{
+  width: 50px;
+  height: 1px;
+  margin-top: 9px;
+  background-color: black;
+}
+.bold-heading{
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+.third-heading{
+  font-size: 15px;
+  line-height: 20px;
+}
+.subscribe{
+  height: 220px;
+  text-align: center;
+  margin-top: 40px;
+}
+.input{
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+.email-here{
+  margin-right: 5px;
+  padding-left: 10px;
+  font-size: 18px;
+  width: 430px;
+  height: 50px;
+  border-radius: 5px;
+  border: none;
+}
+.sub-btn{
+  height: 50px;
+  font-size: 18px;
+  padding-left: 40px;
+  padding-right: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+}
+.top-heading{
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 30px;
+  
+}
+.top-heading p{
+  font-size: 15px;
+  
+}
+.side-line{
+  width: 182px;
+  background-color: black;
+  height: 2px;
+  margin-top: 8px;
+  
+}
+.sub-headers h1{
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.footer{
+  height: 250px;
+  background-color: rgb(21, 20, 20);
+  color: white;
+  padding-top: 40px;
+  align-items: center;
+  
+}
+.ver-lines{
+  width: 2px;
+  height: 150px;
+  background-color: white;
+}
+.upper{
+  display: flex;
+  justify-content: space-evenly;
+}
+.one{
+  line-height: 40px;
+}
+.one-icons{
+  display: flex;
+  gap: 20px;
+  font-size: 30px;
+  margin-top: 15px;
+}
+.two h3{
+  margin-bottom: 15px;
+
+}
+.two{
+  line-height: 24px;
+}
+.three h3{
+  margin-bottom: 15px;
+
+}
+.three{
+  line-height: 24px;
+}
+.four h3{
+  margin-bottom: 15px;
+}
+.mail{
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.mail a{
+  color: white;
+}
+.location{
+  display: flex;
+  gap: 5px;
+}
+.underline{
+  width: 95%;
+  margin-left: 29px;
+  margin-top: 15px;
+  height: 2px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+}
+.manora-rights{
+  margin-top: 10px;
+  gap: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+
+/* FIXED BACKGROUND SECTION */
+
+.fixed-banner {
+  min-height: 500px;
+  background-image: url("../assets/images/banners/portrait-young-handsome-bearded-man_1303-19639.avif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
